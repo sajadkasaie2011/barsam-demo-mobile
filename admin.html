@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پنل مدیریت | BARSAM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/admin.css">
+<script>(function(){try{const t=localStorage.getItem('barsam-theme');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark')}catch(e){}})();</script>
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body class="admin-body">
+<div class="admin-shell">
+<aside class="admin-sidebar" id="adminSidebar">
+  <a class="admin-brand" href="index.html"><img src="logo.png" alt=""><span><b>برسام</b><small>BARSAM ADMIN</small></span></a>
+  <div class="admin-profile"><div class="avatar">A</div><div><b>مدیر سیستم</b><small>حساب نمایشی</small></div><span class="online-dot"></span></div>
+  <nav class="admin-nav" aria-label="ناوبری مدیریت">
+    <button class="admin-nav-item active" data-view="overview"><span>▦</span> نمای کلی</button>
+    <button class="admin-nav-item" data-view="requests"><span>▤</span> درخواست‌های مشتریان <em id="requestNavCount">۳</em></button>
+    <button class="admin-nav-item" data-view="projects"><span>◫</span> مدیریت پروژه‌ها</button>
+    <button class="admin-nav-item" data-view="archive"><span>▣</span> بایگانی</button>
+    <button class="admin-nav-item" data-view="developers"><span>♙</span> دولوپرها</button>
+    <button class="admin-nav-item" data-view="assignments"><span>⇄</span> تخصیص پروژه</button>
+    <button class="admin-nav-item" data-view="settings"><span>⚙</span> تنظیمات</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="demo-label"><i></i><span>مدیریت محلی · Demo Mode</span></div><a href="developer.html">فضای کاری دولوپر ←</a><a href="index.html">← بازگشت به سایت</a></div>
+</aside>
+<main class="admin-main">
+<header class="admin-topbar"><button id="sidebarToggle" class="icon-btn mobile-only" aria-label="باز کردن منو">☰</button><div><small>پنل مدیریت برسام</small><h1 id="pageTitle">نمای کلی</h1></div><div class="top-actions"><span class="today-label" id="todayLabel"></span><button class="icon-btn" data-theme-toggle aria-label="تغییر پوسته">◐</button><button class="admin-user" type="button"><span class="avatar small">A</span><span>مدیر سیستم</span></button><button class="icon-btn" id="adminLogout" type="button" aria-label="خروج از حساب" title="خروج">↪</button></div></header>
+<div class="demo-warning"><b>نسخه فرانت‌اند آزمایشی</b> درخواست‌ها و پروژه‌های واقعیِ ثبت‌شده در همین مرورگر مدیریت می‌شوند؛ اطلاعات در سرور یا دستگاه‌های دیگر همگام نمی‌شوند.</div>
+<div id="adminContent" class="admin-content" aria-live="polite"></div>
+</main></div>
+<div class="modal-backdrop" id="modalBackdrop" hidden><section class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="بستن">×</button><h2 id="modalTitle">جزئیات</h2><div id="modalBody"></div><div class="modal-actions" id="modalActions"></div></section></div>
+<div class="toast" id="adminToast" role="status"></div>
+<script src="js/portal-auth.js"></script><script src="js/theme.js"></script><script src="config/developer-accounts.js"></script><script src="js/admin.js"></script>
+<script>document.getElementById('adminLogout')?.addEventListener('click',()=>window.BARSAM_PORTAL_LOGOUT?.());</script>
+</body></html>

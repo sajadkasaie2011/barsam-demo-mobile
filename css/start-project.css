@@ -1,0 +1,646 @@
+/* ==========================================================================
+   BARSAM | برسام — Start Project Page Scoped Styles (.start-project-page)
+   Preserves existing BARSAM theme tokens, glassmorphism, RTL & Vazirmatn/Inter.
+   ========================================================================== */
+
+.start-project-page .sp-hero {
+  padding: 3.75rem 0 2.5rem;
+  border-bottom: 1px solid var(--border-neutral);
+}
+
+.start-project-page .sp-hero p {
+  max-width: 720px;
+  margin-top: 0.85rem;
+  font-size: 1.05rem;
+}
+
+.start-project-page .sp-section {
+  padding: 3.5rem 0 5rem;
+}
+
+.start-project-page .sp-shell {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--bg-card-gradient);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Progress & 5-Step Indicator */
+.start-project-page .sp-progress-wrap {
+  margin-bottom: 2rem;
+}
+
+.start-project-page .sp-progress-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.start-project-page .sp-progress-count {
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+
+.start-project-page .sp-progress-track {
+  width: 100%;
+  height: 7px;
+  border-radius: var(--radius-full);
+  background: var(--bg-input);
+  border: 1px solid var(--border-neutral);
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.start-project-page .sp-progress-bar {
+  height: 100%;
+  width: 20%;
+  background: var(--accent-primary);
+  border-radius: var(--radius-full);
+  transition: width var(--transition-base);
+}
+
+.start-project-page .sp-stepper {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.start-project-page .sp-step-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  border: 1px solid var(--border-neutral);
+  color: var(--text-muted);
+  text-align: right;
+  transition: all var(--transition-fast);
+  min-height: 58px;
+}
+
+.start-project-page .sp-step-btn:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.start-project-page .sp-step-btn.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  box-shadow: 0 0 0 1px var(--focus-ring);
+}
+
+.start-project-page .sp-step-btn.is-completed {
+  background: var(--bg-surface);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.start-project-page .sp-step-num {
+  font-size: 0.75rem;
+  font-weight: 800;
+  opacity: 0.85;
+}
+
+.start-project-page .sp-step-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.start-project-page .sp-step-status {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.start-project-page .sp-step-btn.is-active .sp-step-status,
+.start-project-page .sp-step-btn.is-completed .sp-step-status {
+  color: var(--accent-primary);
+}
+
+/* Form Panes & Layout */
+.start-project-page .sp-step-pane {
+  display: none;
+}
+
+.start-project-page .sp-step-pane.is-active {
+  display: block;
+  animation: spFadeIn 0.28s var(--ease-out);
+}
+
+@keyframes spFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.start-project-page .sp-pane-header {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-neutral);
+}
+
+.start-project-page .sp-pane-header h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.35rem;
+}
+
+.start-project-page .sp-pane-header p {
+  font-size: 0.94rem;
+}
+
+.start-project-page .sp-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem 1.25rem;
+}
+
+.start-project-page .sp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.15rem;
+}
+
+.start-project-page .sp-grid-2 .sp-field {
+  margin-bottom: 0;
+}
+
+.start-project-page .sp-label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.start-project-page .sp-req {
+  color: var(--accent-primary);
+  font-weight: 800;
+}
+
+.start-project-page .sp-opt {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.start-project-page .sp-hint {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.start-project-page .sp-input,
+.start-project-page .sp-select,
+.start-project-page .sp-textarea {
+  width: 100%;
+  padding: 0.82rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+}
+
+.start-project-page .sp-select option {
+  background: var(--bg-surface-elevated);
+  color: var(--text-primary);
+}
+
+.start-project-page .sp-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.start-project-page .sp-input:focus,
+.start-project-page .sp-select:focus,
+.start-project-page .sp-textarea:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.start-project-page .sp-input.is-invalid,
+.start-project-page .sp-select.is-invalid,
+.start-project-page .sp-textarea.is-invalid {
+  border-color: #e05252;
+  box-shadow: 0 0 0 3px rgba(224, 82, 82, 0.16);
+}
+
+.start-project-page .sp-error {
+  font-size: 0.8rem;
+  color: #e05252;
+  min-height: 1.15rem;
+  font-weight: 600;
+}
+
+[data-theme="dark"] .start-project-page .sp-error {
+  color: #ff8787;
+}
+
+/* No-Brand Toggle Banner & Collapsible Brand Fields */
+.start-project-page .sp-nobrand-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.35rem;
+}
+
+.start-project-page .sp-check-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  cursor: pointer;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.55;
+}
+
+.start-project-page .sp-check-label input[type="checkbox"] {
+  accent-color: var(--accent-primary);
+  width: 18px;
+  height: 18px;
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.start-project-page .sp-brand-fields.is-disabled {
+  opacity: 0.52;
+  pointer-events: none;
+  user-select: none;
+}
+
+.start-project-page .sp-brand-note {
+  margin-bottom: 1.15rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  border: 1px dashed var(--border-strong);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+}
+
+/* Color Swatch Helper */
+.start-project-page .sp-color-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.start-project-page .sp-color-picker {
+  width: 46px;
+  height: 44px;
+  padding: 0.2rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-input);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* File Upload & Attachment List */
+.start-project-page .sp-dropzone {
+  border: 1.5px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--bg-input);
+  padding: 1.4rem;
+  text-align: center;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.start-project-page .sp-dropzone.is-dragover {
+  border-color: var(--accent-primary);
+  background: var(--accent-soft);
+}
+
+.start-project-page .sp-file-input-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.start-project-page .sp-file-list {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.start-project-page .sp-file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 0.95rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.86rem;
+}
+
+.start-project-page .sp-file-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.start-project-page .sp-file-name {
+  font-weight: 700;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.start-project-page .sp-file-size {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.start-project-page .sp-file-remove {
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-neutral);
+  background: var(--bg-input);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.start-project-page .sp-file-remove:hover {
+  border-color: #e05252;
+  color: #e05252;
+}
+
+/* Step 5 — Final Review Sections */
+.start-project-page .sp-review-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.start-project-page .sp-review-card {
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.3rem;
+}
+
+.start-project-page .sp-review-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.7rem;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid var(--border-neutral);
+}
+
+.start-project-page .sp-review-head h3 {
+  font-size: 1.05rem;
+  color: var(--accent-primary);
+}
+
+.start-project-page .sp-edit-btn {
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  transition: all var(--transition-fast);
+}
+
+.start-project-page .sp-edit-btn:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.start-project-page .sp-review-dl {
+  display: grid;
+  grid-template-columns: minmax(150px, 210px) 1fr;
+  gap: 0.55rem 1rem;
+  font-size: 0.9rem;
+}
+
+.start-project-page .sp-review-dt {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.start-project-page .sp-review-dd {
+  color: var(--text-primary);
+  word-break: break-word;
+  white-space: pre-line;
+}
+
+/* Privacy Notice & Confirmation Box */
+.start-project-page .sp-privacy-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.15rem;
+}
+
+.start-project-page .sp-privacy-title {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.start-project-page .sp-privacy-text {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.start-project-page .sp-confirm-box {
+  background: var(--bg-input);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* Wizard Action Bar */
+.start-project-page .sp-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--border-neutral);
+}
+
+.start-project-page .sp-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.start-project-page .btn:disabled,
+.start-project-page .btn[aria-disabled="true"] {
+  opacity: 0.48;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Demo / Status Notice */
+.start-project-page .sp-demo-banner {
+  margin-top: 1.25rem;
+  padding: 1.25rem 1.4rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--accent-soft);
+  color: var(--text-primary);
+}
+
+.start-project-page .sp-demo-banner h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.45rem;
+  color: var(--accent-primary);
+}
+
+.start-project-page .sp-demo-banner p {
+  font-size: 0.92rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.start-project-page .sp-demo-banner p:last-child {
+  margin-bottom: 0;
+}
+
+/* Confirmation Modal */
+.start-project-page .sp-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(7, 10, 9, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.start-project-page .sp-modal-backdrop.is-open {
+  display: flex;
+}
+
+.start-project-page .sp-modal {
+  width: 100%;
+  max-width: 460px;
+  background: var(--bg-card-gradient);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-lg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+[data-theme="light"] .start-project-page .sp-modal {
+  background: rgba(220, 229, 220, 0.94);
+}
+
+.start-project-page .sp-modal h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.65rem;
+}
+
+.start-project-page .sp-modal p {
+  font-size: 0.92rem;
+  margin-bottom: 1.4rem;
+}
+
+.start-project-page .sp-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Responsive Overrides for Start Project Page */
+@media (max-width: 900px) {
+  .start-project-page .sp-stepper {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .start-project-page .sp-shell {
+    padding: 1.35rem;
+    border-radius: var(--radius-md);
+  }
+
+  .start-project-page .sp-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .start-project-page .sp-stepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .start-project-page .sp-review-dl {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+
+  .start-project-page .sp-review-dt {
+    margin-top: 0.45rem;
+  }
+
+  .start-project-page .sp-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .start-project-page .sp-actions-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .start-project-page .sp-actions .btn {
+    width: 100%;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  .start-project-page .sp-stepper {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,87 @@
+/* ==========================================================================
+   BARSAM | برسام — Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .hero-grid,
+  .intro-box,
+  .service-row,
+  .project-card.featured-wide {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card.featured-wide {
+    grid-column: span 1;
+  }
+
+  .project-card.featured-wide .project-thumb {
+    border-left: none;
+    border-bottom: 1px solid var(--border-neutral);
+  }
+
+  .service-row.reverse .service-visual {
+    order: 0;
+  }
+
+  .workflow-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-nav,
+  .header-actions .btn,
+  .header-actions .theme-toggle {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: flex;
+  }
+
+  .grid-3,
+  .grid-2,
+  .project-grid,
+  .workflow-grid,
+  .service-check-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 3.75rem 0;
+  }
+
+  .hero {
+    padding: 3rem 0 3.5rem;
+  }
+
+  .ui-panel-top,
+  .ui-panel-bottom {
+    position: static;
+    margin-top: 1rem;
+    animation: none;
+  }
+
+  .hero-visual {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .stepper {
+    flex-wrap: wrap;
+  }
+
+  .step-indicator {
+    flex: 1 1 calc(33% - 0.5rem);
+    font-size: 0.76rem;
+  }
+
+  .cta-banner {
+    padding: 2.5rem 1.5rem;
+  }
+}

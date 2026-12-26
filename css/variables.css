@@ -1,0 +1,138 @@
+/* ==========================================================================
+   BARSAM | برسام — Design System Variables (Dark Mode First + Light Mode)
+   ========================================================================== */
+
+:root {
+  /* Official Brand Color Palette */
+  --color-charcoal: #0B100E;
+  --color-lime: #B7F52A;
+  --color-forest: #183B2A;
+  --color-dark-green: #10251B;
+  --color-white: #FFFFFF;
+
+  /* Semantic Theme Tokens (Dark Mode Default) */
+  --bg-body: var(--color-charcoal);
+  --bg-body-gradient:
+    radial-gradient(circle at 12% 10%, rgba(24, 59, 42, 0.48) 0%, transparent 42%),
+    radial-gradient(circle at 88% 30%, rgba(16, 37, 27, 0.72) 0%, transparent 48%),
+    radial-gradient(circle at 50% 90%, rgba(24, 59, 42, 0.28) 0%, transparent 50%);
+  --bg-surface: var(--color-dark-green);
+  --bg-surface-elevated: var(--color-forest);
+  --bg-card-gradient: linear-gradient(155deg, rgba(24, 59, 42, 0.45) 0%, rgba(16, 37, 27, 0.75) 100%);
+  --bg-glass: rgba(16, 37, 27, 0.72);
+  --bg-header: rgba(11, 16, 14, 0.85);
+  --bg-mobile-nav: rgba(11, 16, 14, 0.97);
+  --bg-footer: linear-gradient(180deg, rgba(16, 37, 27, 0.55) 0%, #070a09 100%);
+  --bg-input: rgba(11, 16, 14, 0.75);
+  --bg-code-line: rgba(255, 255, 255, 0.12);
+  --bg-thumb: radial-gradient(circle at 20% 20%, rgba(183, 245, 42, 0.16), rgba(16, 37, 27, 0.95) 65%);
+  --bg-cta: linear-gradient(120deg, var(--color-forest) 0%, var(--color-dark-green) 60%, #0d1d15 100%);
+  --bg-service-visual: linear-gradient(145deg, rgba(24, 59, 42, 0.55), rgba(11, 16, 14, 0.9));
+  --bg-auth-card: linear-gradient(160deg, rgba(24, 59, 42, 0.55) 0%, rgba(16, 37, 27, 0.9) 100%);
+  --bg-hero-glow: radial-gradient(circle, rgba(183, 245, 42, 0.2) 0%, rgba(24, 59, 42, 0.25) 45%, transparent 72%);
+
+  --text-primary: var(--color-white);
+  --text-secondary: rgba(255, 255, 255, 0.78);
+  --text-muted: rgba(255, 255, 255, 0.56);
+  --text-on-accent: var(--color-charcoal);
+  --text-on-primary-btn: var(--color-charcoal);
+
+  --accent-primary: var(--color-lime);
+  --accent-hover: #c6ff45;
+  --accent-soft: rgba(183, 245, 42, 0.12);
+  --accent-glow: rgba(183, 245, 42, 0.25);
+
+  --btn-primary-bg: var(--color-lime);
+  --btn-primary-hover: #c6ff45;
+  --btn-primary-text: var(--color-charcoal);
+  --btn-primary-shadow: 0 0 22px rgba(183, 245, 42, 0.22);
+  --btn-primary-hover-shadow: 0 8px 28px rgba(183, 245, 42, 0.35);
+
+  --border-subtle: rgba(183, 245, 42, 0.14);
+  --border-strong: rgba(183, 245, 42, 0.38);
+  --border-neutral: rgba(255, 255, 255, 0.08);
+
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+  --shadow-glow: 0 0 28px rgba(183, 245, 42, 0.18);
+
+  --step-num-color: rgba(183, 245, 42, 0.35);
+  --bar-gradient: linear-gradient(180deg, var(--color-lime) 0%, var(--color-forest) 100%);
+  --badge-bg: rgba(11, 16, 14, 0.85);
+  --tag-bg: rgba(24, 59, 42, 0.75);
+  --icon-box-bg: rgba(11, 16, 14, 0.7);
+  --focus-ring: rgba(183, 245, 42, 0.14);
+
+  /* Typography */
+  --font-fa: 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-en: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --header-height: 80px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.2s var(--ease-out);
+  --transition-base: 0.35s var(--ease-out);
+  --transition-theme: background-color 0.35s var(--ease-out), color 0.3s var(--ease-out), border-color 0.3s var(--ease-out), box-shadow 0.35s var(--ease-out);
+}
+
+/* Light Mode Tokens — Official BARSAM Palette + Premium Glassmorphism */
+[data-theme="light"] {
+  /* Official BARSAM Light Mode Palette */
+  --bg-body: #DCE5DC;
+  --bg-body-gradient: none;
+  --bg-surface: #C8D5C9;
+  --bg-surface-elevated: #C8D5C9;
+  --bg-card-gradient: #C8D5C9;
+  --bg-glass: rgba(200, 213, 201, 0.94);
+  --bg-header: rgba(220, 229, 220, 0.96);
+  --bg-mobile-nav: rgba(220, 229, 220, 0.98);
+  --bg-footer: #C8D5C9;
+  --bg-input: #DCE5DC;
+  --bg-code-line: rgba(23, 35, 27, 0.08);
+  --bg-thumb: #C8D5C9;
+  --bg-cta: #C8D5C9;
+  --bg-service-visual: #C8D5C9;
+  --bg-auth-card: #C8D5C9;
+  --bg-hero-glow: none;
+
+  --text-primary: #17231B;
+  --text-secondary: #637166;
+  --text-muted: #637166;
+  --text-on-accent: #0B100E;
+  --text-on-primary-btn: #0B100E;
+
+  --accent-primary: #365C2B;
+  --accent-hover: #294720;
+  --accent-soft: rgba(54, 92, 43, 0.10);
+  --accent-glow: rgba(54, 92, 43, 0.12);
+
+  --btn-primary-bg: #B7F52A;
+  --btn-primary-hover: #a7e41e;
+  --btn-primary-text: #0B100E;
+  --btn-primary-shadow: 0 4px 12px rgba(54, 92, 43, 0.12);
+  --btn-primary-hover-shadow: 0 7px 18px rgba(54, 92, 43, 0.18);
+
+  --border-subtle: #B3C2B5;
+  --border-strong: #B3C2B5;
+  --border-neutral: #B3C2B5;
+
+  --shadow-sm: 0 3px 10px rgba(23, 35, 27, 0.05);
+  --shadow-md: 0 8px 22px rgba(23, 35, 27, 0.07);
+  --shadow-lg: 0 16px 38px rgba(23, 35, 27, 0.10);
+  --shadow-glow: 0 0 0 1px rgba(54, 92, 43, 0.10);
+
+  --step-num-color: rgba(54, 92, 43, 0.30);
+  --bar-gradient: linear-gradient(180deg, #B7F52A 0%, #365C2B 100%);
+  --badge-bg: #DCE5DC;
+  --tag-bg: #C8D5C9;
+  --icon-box-bg: #C8D5C9;
+  --focus-ring: rgba(54, 92, 43, 0.18);
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جزئیات پروژه | برسام (BARSAM)</title>
+  <meta name="description" content="بررسی جزئیات پروژه مفهومی در استودیو برسام.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('barsam-theme');
+        var theme = (saved === 'light' || saved === 'dark')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">رفتن به محتوای اصلی</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="صفحه اصلی برسام">
+        <img src="logo.png" alt="لوگو برسام" width="36" height="36">
+        <span class="brand-wordmark">
+          <span class="fa">برسام</span>
+          <span class="sep">|</span>
+          <span class="en">BARSAM</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a href="index.html" class="nav-link">خانه</a>
+        <a href="services.html" class="nav-link">خدمات</a>
+        <a href="about.html" class="nav-link">درباره ما</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="تغییر پوسته" aria-pressed="false"></button>
+        <a href="auth.html" class="btn btn-primary btn-sm">ورود / ثبت‌نام</a>
+        <button id="mobileToggle" class="mobile-toggle" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <nav id="mobileNav" class="mobile-nav" aria-label="منوی موبایل">
+    <a href="index.html" class="nav-link">خانه</a>
+    <a href="services.html" class="nav-link">خدمات</a>
+    <a href="about.html" class="nav-link">درباره ما</a>
+    <div class="mobile-theme-row">
+      <span id="mobileThemeLabel">پوسته سایت</span>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="تغییر پوسته" aria-pressed="false"></button>
+    </div>
+    <a href="auth.html" class="btn btn-primary">ورود / ثبت‌نام</a>
+  </nav>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow" id="detailCategory">پروژه مفهومی</div>
+        <h1 id="detailTitle">جزئیات پروژه</h1>
+        <p id="detailOverview">در حال بارگذاری اطلاعات پروژه...</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <h3>اهداف طراحی</h3>
+          <ul class="check-list" id="detailObjectives"></ul>
+        </div>
+        <div class="card">
+          <h3>خدمات و فناوری‌ها</h3>
+          <div style="margin:1rem 0;">
+            <div class="text-muted" style="font-size:0.88rem; margin-bottom:0.5rem;">خدمات ارائه‌شده:</div>
+            <div id="detailServices" style="display:flex; flex-wrap:wrap; gap:0.5rem;"></div>
+          </div>
+          <div style="margin-top:1.25rem;">
+            <div class="text-muted" style="font-size:0.88rem; margin-bottom:0.5rem;">فناوری‌ها:</div>
+            <div id="detailTags" style="display:flex; flex-wrap:wrap; gap:0.5rem;"></div>
+          </div>
+        </div>
+      </div>
+      <div class="container" style="margin-top:2.5rem; display:flex; gap:1rem;">
+        <a href="start-project.html" class="btn btn-primary">شروع پروژه مشابه</a>
+        <a href="projects.html" class="btn btn-secondary">بازگشت به پروژه‌ها</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <img src="logo.png" alt="لوگو برسام" width="34" height="34">
+            <span class="brand-wordmark">
+              <span class="fa">برسام</span>
+              <span class="sep">|</span>
+              <span class="en">BARSAM</span>
+            </span>
+          </a>
+          <p>ایده‌ها را به تجربه‌های دیجیتال تبدیل می‌کنیم. طراحی وب‌سایت، توسعه فرانت‌اند و محصولات دیجیتال با دقت و استانداردهای مدرن.</p>
+          <div class="footer-statement ltr">BARSAM — Build Beyond Expectations.</div>
+        </div>
+        <div class="footer-col">
+          <h4>دسترسی سریع</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">خانه</a></li>
+            <li><a href="services.html">خدمات</a></li>
+            <li><a href="about.html">درباره ما</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>ارتباط با ما</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@barsam.example" class="ltr">hello@barsam.example</a></li>
+            <li><span class="ltr">+98 21 0000 0000</span></li>
+          </ul>
+          <div class="social-row">
+            <a href="#" class="social-btn" aria-label="اینستاگرام (جایگزین شود)">IG</a>
+            <a href="#" class="social-btn" aria-label="لینکدین (جایگزین شود)">IN</a>
+            <a href="#" class="social-btn" aria-label="گیت‌هاب (جایگزین شود)">GH</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span id="currentYear">2026</span> استودیو دیجیتال برسام (BARSAM). تمامی حقوق محفوظ است.</div>
+        <div>ساخته شده با تمرکز بر کیفیت، دقت و طراحی آینده‌نگر.</div>
+      </div>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" aria-label="بازگشت به بالا">↑</button>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/projects.js"></script>
+
+</body>
+</html>

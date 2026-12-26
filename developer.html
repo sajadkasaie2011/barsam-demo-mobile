@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فضای کاری دولوپر | BARSAM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/developer.css">
+<script>(function(){try{const t=localStorage.getItem('barsam-theme');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark')}catch(e){}})();</script>
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body class="dev-body">
+<section class="dev-login" id="devLogin">
+ <div class="login-card">
+  <a class="dev-brand" href="index.html"><img src="logo.png" alt=""><span><b>برسام</b><small>BARSAM DEVELOPER</small></span></a>
+  <div class="login-symbol">⌘</div><h1>ورود به فضای دولوپر</h1><p>برای مشاهده پروژه‌های اختصاص‌یافته وارد حساب نمایشی شوید.</p>
+  <form id="devLoginForm">
+   <label for="devUser">نام کاربری</label><input id="devUser" class="dev-input" autocomplete="username" value="arman.dev" required>
+   <label for="devPass">رمز نمایشی</label><input id="devPass" class="dev-input" type="password" autocomplete="current-password" placeholder="demo123" required>
+   <button class="dev-primary" type="submit">ورود به پنل</button>
+  </form>
+  <div class="demo-hint"><b>حساب‌های نمونه</b><span>arman.dev · mehdi.dev · taraneh.dev</span><small>رمز نمایشی برای همه حساب‌ها: demo123</small></div>
+  <a class="back-link" href="auth.html">بازگشت به صفحه ورود ←</a>
+ </div>
+</section>
+<div class="dev-shell" id="devShell" hidden>
+ <aside class="dev-sidebar" id="devSidebar">
+  <a class="dev-brand" href="index.html"><img src="logo.png" alt=""><span><b>برسام</b><small>DEVELOPER WORKSPACE</small></span></a>
+  <div class="dev-person"><div class="dev-avatar" id="devAvatar">A</div><div><b id="devName">آرمان رضایی</b><small id="devSpecialty">Front-end Developer</small></div><i></i></div>
+  <nav class="dev-nav">
+   <button class="active" data-page="overview"><span>▦</span> نمای کلی</button>
+   <button data-page="projects"><span>◫</span> پروژه‌های من</button>
+   <button data-page="completed"><span>✓</span> پروژه‌های انجام‌شده</button>
+   <button data-page="tasks"><span>☑</span> وظایف</button>
+   <button data-page="files"><span>▧</span> فایل‌های پروژه</button>
+   <button data-page="profile"><span>♙</span> پروفایل</button>
+  </nav>
+  <div class="dev-side-bottom"><span class="demo-label"><i></i> محیط آزمایشی · Mock Data</span><a href="admin.html">پنل مدیریت</a><button id="devLogout">خروج از حساب</button></div>
+ </aside>
+ <main class="dev-main">
+  <header class="dev-topbar"><button class="dev-menu" id="devMenu">☰</button><div><small>فضای کاری برسام</small><h1 id="devPageTitle">نمای کلی</h1></div><div class="dev-top-actions"><span class="demo-chip">نسخه نمایشی</span><button class="dev-theme" data-theme-toggle aria-label="تغییر پوسته">◐</button></div></header>
+  <div class="dev-notice">این محیط صرفاً نمایشی است. اطلاعات در مرورگر همین دستگاه نگهداری می‌شوند و احراز هویت یا ذخیره‌سازی سروری واقعی وجود ندارد.</div>
+  <section class="dev-content" id="devContent" aria-live="polite"></section>
+ </main>
+</div>
+<div class="dev-toast" id="devToast" role="status"></div>
+<script src="js/portal-auth.js"></script><script src="js/theme.js"></script><script src="config/developer-accounts.js"></script><script src="js/developer.js"></script>
+</body></html>

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شروع یک پروژه وب | برسام (BARSAM)</title>
+  <meta name="description" content="فرم پنج‌مرحله‌ای ثبت درخواست طراحی و توسعه وب‌سایت در استودیو دیجیتال برسام.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/start-project.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('barsam-theme');
+        var theme = (saved === 'light' || saved === 'dark')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body class="start-project-page">
+  <a href="#main-content" class="skip-link">رفتن به محتوای اصلی</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="صفحه اصلی برسام">
+        <img src="logo.png" alt="لوگو برسام" width="36" height="36">
+        <span class="brand-wordmark">
+          <span class="fa">برسام</span>
+          <span class="sep">|</span>
+          <span class="en">BARSAM</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a href="index.html" class="nav-link">خانه</a>
+        <a href="services.html" class="nav-link">خدمات</a>
+        <a href="about.html" class="nav-link">درباره ما</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="تغییر پوسته" aria-pressed="false"></button>
+        <a href="auth.html" class="btn btn-primary btn-sm">ورود / ثبت‌نام</a>
+        <button id="mobileToggle" class="mobile-toggle" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <nav id="mobileNav" class="mobile-nav" aria-label="منوی موبایل">
+    <a href="index.html" class="nav-link">خانه</a>
+    <a href="services.html" class="nav-link">خدمات</a>
+    <a href="about.html" class="nav-link">درباره ما</a>
+    <div class="mobile-theme-row">
+      <span id="mobileThemeLabel">پوسته سایت</span>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="تغییر پوسته" aria-pressed="false"></button>
+    </div>
+    <a href="auth.html" class="btn btn-primary">ورود / ثبت‌نام</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="sp-hero">
+      <div class="container">
+        <div class="eyebrow"><span class="dot"></span> ثبت درخواست طراحی و توسعه وب‌سایت</div>
+        <h1>شروع پروژه <span class="text-lime">وب‌سایت شما</span></h1>
+        <p>این فرم پنج‌مرحله‌ای به‌صورت اختصاصی برای ثبت جزئیات پروژه طراحی و توسعه وب‌سایت در استودیو برسام طراحی شده است. اطلاعات را مرحله‌به‌مرحله وارد کنید و در گام پایانی بازبینی نمایید.</p>
+      </div>
+    </section>
+
+    <section class="sp-section">
+      <div class="container">
+        <div class="sp-shell" id="wizardShell">
+          <!-- Progress Bar & 5-Step Indicator -->
+          <div class="sp-progress-wrap" aria-label="پیشرفت فرم پنج‌مرحله‌ای">
+            <div class="sp-progress-meta">
+              <span id="spProgressText">مرحله ۱ از ۵ — اطلاعات فردی</span>
+              <span id="spProgressPercent" class="sp-progress-count ltr">20%</span>
+            </div>
+            <div class="sp-progress-track" role="progressbar" id="spProgressBarTrack" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" aria-label="درصد پیشرفت فرم">
+              <div class="sp-progress-bar" id="spProgressBarFill"></div>
+            </div>
+
+            <div class="sp-stepper" role="tablist" aria-label="مراحل فرم درخواست وب‌سایت">
+              <button type="button" class="sp-step-btn is-active" data-step-target="0" role="tab" aria-selected="true">
+                <span class="sp-step-num">مرحله ۱</span>
+                <span class="sp-step-title">اطلاعات فردی</span>
+                <span class="sp-step-status" data-step-status>در حال تکمیل</span>
+              </button>
+              <button type="button" class="sp-step-btn" data-step-target="1" role="tab" aria-selected="false">
+                <span class="sp-step-num">مرحله ۲</span>
+                <span class="sp-step-title">برند و کسب‌وکار</span>
+                <span class="sp-step-status" data-step-status>اختیاری</span>
+              </button>
+              <button type="button" class="sp-step-btn" data-step-target="2" role="tab" aria-selected="false">
+                <span class="sp-step-num">مرحله ۳</span>
+                <span class="sp-step-title">اطلاعات وب‌سایت</span>
+                <span class="sp-step-status" data-step-status>در انتظار</span>
+              </button>
+              <button type="button" class="sp-step-btn" data-step-target="3" role="tab" aria-selected="false">
+                <span class="sp-step-num">مرحله ۴</span>
+                <span class="sp-step-title">توضیحات و نیازمندی‌ها</span>
+                <span class="sp-step-status" data-step-status>در انتظار</span>
+              </button>
+              <button type="button" class="sp-step-btn" data-step-target="4" role="tab" aria-selected="false">
+                <span class="sp-step-num">مرحله ۵</span>
+                <span class="sp-step-title">بازبینی و تأیید نهایی</span>
+                <span class="sp-step-status" data-step-status>در انتظار</span>
+              </button>
+            </div>
+          </div>
+
+          <form id="startProjectForm" novalidate>
+            <!-- STEP 1: PERSONAL INFORMATION -->
+            <div class="sp-step-pane is-active" data-step-pane="0" role="tabpanel">
+              <div class="sp-pane-header">
+                <h2>۱. اطلاعات فردی</h2>
+                <p>اطلاعات تماس اصلی شما برای هماهنگی و بررسی درخواست پروژه وب‌سایت.</p>
+              </div>
+
+              <div class="sp-grid-2">
+                <div class="sp-field">
+                  <label class="sp-label" for="spFullName">
+                    نام و نام خانوادگی <span class="sp-req" aria-hidden="true">*</span>
+                  </label>
+                  <input id="spFullName" name="fullName" type="text" class="sp-input" autocomplete="name" required placeholder="مثال: آرش محمدی">
+                  <div id="errFullName" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spPhone">
+                    شماره تماس <span class="sp-req" aria-hidden="true">*</span>
+                  </label>
+                  <input id="spPhone" name="phone" type="tel" class="sp-input ltr" autocomplete="tel" required placeholder="09123456789 یا +989123456789">
+                  <span class="sp-hint">شماره همراه یا ثابت معتبر وارد کنید.</span>
+                  <div id="errPhone" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spEmail">
+                    آدرس ایمیل <span class="sp-req" aria-hidden="true">*</span>
+                  </label>
+                  <input id="spEmail" name="email" type="email" class="sp-input ltr" autocomplete="email" required placeholder="name@example.com">
+                  <div id="errEmail" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spCompany">
+                    نام شرکت یا سازمان <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <input id="spCompany" name="company" type="text" class="sp-input" autocomplete="organization" placeholder="نام شرکت یا مجموعه (در صورت وجود)">
+                  <div id="errCompany" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 2: BRAND AND BUSINESS INFORMATION -->
+            <div class="sp-step-pane" data-step-pane="1" role="tabpanel">
+              <div class="sp-pane-header">
+                <h2>۲. اطلاعات برند و کسب‌وکار</h2>
+                <p>تمام فیلدهای این مرحله اختیاری هستند. در صورت نداشتن برند مشخص، گزینه زیر را فعال کنید.</p>
+              </div>
+
+              <div class="sp-nobrand-box">
+                <label class="sp-check-label" for="spNoBrandCheckbox">
+                  <input id="spNoBrandCheckbox" name="noBrand" type="checkbox">
+                  <span>در حال حاضر برند یا کسب‌وکار مشخصی ندارم.</span>
+                </label>
+              </div>
+
+              <div id="spBrandDisabledNote" class="sp-brand-note" style="display:none;" role="status">
+                حالت «نداشتن برند مشخص» فعال است. فیلدهای برند موقتاً غیرفعال شده‌اند و اطلاعات پیشین شما بدون حذف در فرم حفظ می‌شوند.
+              </div>
+
+              <div id="spBrandFieldsContainer" class="sp-brand-fields">
+                <div class="sp-grid-2">
+                  <div class="sp-field">
+                    <label class="sp-label" for="spBrandName">
+                      نام برند <span class="sp-opt">(اختیاری)</span>
+                    </label>
+                    <input id="spBrandName" name="brandName" type="text" class="sp-input" placeholder="مثال: برسام یا نام تجاری شما">
+                    <div id="errBrandName" class="sp-error" role="alert" aria-live="polite"></div>
+                  </div>
+
+                  <div class="sp-field">
+                    <label class="sp-label" for="spBusinessCategory">
+                      دسته‌بندی کسب‌وکار <span class="sp-opt">(اختیاری)</span>
+                    </label>
+                    <input id="spBusinessCategory" name="businessCategory" type="text" class="sp-input" placeholder="مثال: فناوری، خرده‌فروشی، سلامت، آموزش...">
+                    <div id="errBusinessCategory" class="sp-error" role="alert" aria-live="polite"></div>
+                  </div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spBusinessDesc">
+                    توضیح کوتاه کسب‌وکار <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <textarea id="spBusinessDesc" name="businessDesc" rows="3" class="sp-textarea" placeholder="خلاصه‌ای از فعالیت کسب‌وکار یا حوزه کاری خود بنویسید..."></textarea>
+                  <div id="errBusinessDesc" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-grid-2">
+                  <div class="sp-field">
+                    <label class="sp-label" for="spCurrentWebsite">
+                      آدرس وب‌سایت فعلی <span class="sp-opt">(اختیاری)</span>
+                    </label>
+                    <input id="spCurrentWebsite" name="currentWebsite" type="url" class="sp-input ltr" placeholder="https://example.com">
+                    <div id="errCurrentWebsite" class="sp-error" role="alert" aria-live="polite"></div>
+                  </div>
+
+                  <div class="sp-field">
+                    <label class="sp-label" for="spInstagramUrl">
+                      آدرس اینستاگرام <span class="sp-opt">(اختیاری)</span>
+                    </label>
+                    <input id="spInstagramUrl" name="instagramUrl" type="url" class="sp-input ltr" placeholder="https://instagram.com/yourbrand">
+                    <div id="errInstagramUrl" class="sp-error" role="alert" aria-live="polite"></div>
+                  </div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spOtherSocials">
+                    سایر لینک‌های شبکه‌های اجتماعی <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <textarea id="spOtherSocials" name="otherSocials" rows="2" class="sp-textarea" style="min-height:84px;" placeholder="لینکدین، تلگرام، یوتیوب یا سایر صفحات (هر لینک در یک خط یا جداشده با کاما)"></textarea>
+                  <div id="errOtherSocials" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-grid-2">
+                  <div class="sp-field">
+                    <label class="sp-label" for="spBrandColors">
+                      رنگ‌های برند <span class="sp-opt">(اختیاری)</span>
+                    </label>
+                    <div class="sp-color-row">
+                      <input id="spBrandColorPicker" type="color" class="sp-color-picker" value="#B7F52A" aria-label="انتخابگر رنگ برند">
+                      <input id="spBrandColors" name="brandColors" type="text" class="sp-input ltr" placeholder="مثال: #B7F52A, #0B100E یا سبز لیمویی و مشکی">
+                    </div>
+                    <div id="errBrandColors" class="sp-error" role="alert" aria-live="polite"></div>
+                  </div>
+
+                  <div class="sp-field">
+                    <label class="sp-label" for="spBrandLogo">
+                      آپلود لوگوی برند <span class="sp-opt">(اختیاری)</span>
+                    </label>
+                    <input id="spBrandLogo" name="brandLogo" type="file" class="sp-input" accept=".png,.jpg,.jpeg,.webp,.svg,image/png,image/jpeg,image/webp,image/svg+xml">
+                    <span class="sp-hint" id="spLogoHint">فرمت‌های مجاز: PNG, JPG, JPEG, WEBP, SVG (حداکثر ۵ مگابایت).</span>
+                    <div id="spLogoPreviewInfo" class="sp-hint"></div>
+                    <div id="errBrandLogo" class="sp-error" role="alert" aria-live="polite"></div>
+                  </div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spVisualIdentityDesc">
+                    توضیح هویت بصری <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <textarea id="spVisualIdentityDesc" name="visualIdentityDesc" rows="3" class="sp-textarea" placeholder="لحن بصری، سبک گرافیکی، تایپوگرافی یا حس مورد انتظار از هویت برند..."></textarea>
+                  <div id="errVisualIdentityDesc" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 3: WEBSITE PROJECT INFORMATION -->
+            <div class="sp-step-pane" data-step-pane="2" role="tabpanel">
+              <div class="sp-pane-header">
+                <h2>۳. اطلاعات پروژه وب‌سایت</h2>
+                <p>این فرم صرفاً برای سفارش طراحی و توسعه وب‌سایت است. مشخصات کلیدی وب‌سایت مورد نظر را وارد کنید.</p>
+              </div>
+
+              <div class="sp-grid-2">
+                <div class="sp-field">
+                  <label class="sp-label" for="spProjectName">
+                    نام پروژه <span class="sp-req" aria-hidden="true">*</span>
+                  </label>
+                  <input id="spProjectName" name="projectName" type="text" class="sp-input" required placeholder="مثال: وب‌سایت رسمی و پورتال مشتریان">
+                  <div id="errProjectName" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spWebsiteCategory">
+                    دسته‌بندی وب‌سایت <span class="sp-req" aria-hidden="true">*</span>
+                  </label>
+                  <select id="spWebsiteCategory" name="websiteCategory" class="sp-select" required>
+                    <option value="">انتخاب دسته‌بندی وب‌سایت...</option>
+                    <option value="شرکتی">شرکتی</option>
+                    <option value="فروشگاهی">فروشگاهی</option>
+                    <option value="نمونه‌کار شخصی">نمونه‌کار شخصی</option>
+                    <option value="آموزشی">آموزشی</option>
+                    <option value="خبری و مجله">خبری و مجله</option>
+                    <option value="کسب‌وکار خدماتی">کسب‌وکار خدماتی</option>
+                    <option value="نمونه‌کار">نمونه‌کار</option>
+                    <option value="وب‌سایت سفارشی">وب‌سایت سفارشی</option>
+                  </select>
+                  <div id="errWebsiteCategory" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spWebsiteGoal">
+                    هدف اصلی وب‌سایت <span class="sp-req" aria-hidden="true">*</span>
+                  </label>
+                  <input id="spWebsiteGoal" name="websiteGoal" type="text" class="sp-input" required placeholder="مثال: جذب مشتری جدید، فروش آنلاین، معرفی خدمات یا برند">
+                  <div id="errWebsiteGoal" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spTargetAudience">
+                    مخاطب هدف <span class="sp-req" aria-hidden="true">*</span>
+                  </label>
+                  <input id="spTargetAudience" name="targetAudience" type="text" class="sp-input" required placeholder="مثال: مدیران کسب‌وکار، خریداران آنلاین، دانشجویان...">
+                  <div id="errTargetAudience" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spWebsiteLanguage">
+                    زبان وب‌سایت <span class="sp-req" aria-hidden="true">*</span>
+                  </label>
+                  <select id="spWebsiteLanguage" name="websiteLanguage" class="sp-select" required>
+                    <option value="">انتخاب زبان وب‌سایت...</option>
+                    <option value="فارسی">فارسی</option>
+                    <option value="انگلیسی">انگلیسی</option>
+                    <option value="دوزبانه (فارسی و انگلیسی)">دوزبانه (فارسی و انگلیسی)</option>
+                    <option value="چندزبانه">چندزبانه</option>
+                  </select>
+                  <div id="errWebsiteLanguage" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spStep3RefUrls">
+                    آدرس وب‌سایت‌های مرجع <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <input id="spStep3RefUrls" name="step3ReferenceUrls" type="text" class="sp-input ltr" placeholder="https://ref1.com, https://ref2.com">
+                  <span class="sp-hint">نمونه‌هایی که ساختار یا حس‌وحال آن‌ها برای وب‌سایت شما الهام‌بخش است.</span>
+                  <div id="errStep3RefUrls" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 4: PROJECT DESCRIPTION AND REQUIREMENTS -->
+            <div class="sp-step-pane" data-step-pane="3" role="tabpanel">
+              <div class="sp-pane-header">
+                <h2>۴. توضیحات پروژه و نیازمندی‌ها</h2>
+                <p>جزئیات دقیق وب‌سایت درخواستی، قابلیت‌های اصلی و فایل‌های تکمیلی را مشخص کنید.</p>
+              </div>
+
+              <div class="sp-field">
+                <label class="sp-label" for="spDetailedDesc">
+                  شرح تفصیلی خواسته‌های شما از وب‌سایت <span class="sp-req" aria-hidden="true">*</span>
+                </label>
+                <textarea id="spDetailedDesc" name="detailedDescription" rows="4" class="sp-textarea" required placeholder="به‌صورت دقیق توضیح دهید چه وب‌سایتی نیاز دارید، کاربران چه کاری انجام می‌دهند و انتظار شما از نتیجه نهایی چیست..."></textarea>
+                <div id="errDetailedDesc" class="sp-error" role="alert" aria-live="polite"></div>
+              </div>
+
+              <div class="sp-field">
+                <label class="sp-label" for="spMainFeatures">
+                  قابلیت‌ها و امکانات اصلی درخواستی <span class="sp-req" aria-hidden="true">*</span>
+                </label>
+                <textarea id="spMainFeatures" name="mainFeatures" rows="3" class="sp-textarea" required placeholder="مثال: فرم درخواست مشاوره، فیلتر پیشرفته، پنل کاربری، سبد خرید، چندزبانه بودن یا انیمیشن‌های تعاملی..."></textarea>
+                <div id="errMainFeatures" class="sp-error" role="alert" aria-live="polite"></div>
+              </div>
+
+              <div class="sp-grid-2">
+                <div class="sp-field">
+                  <label class="sp-label" for="spRequiredPages">
+                    صفحات مورد نیاز وب‌سایت <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <textarea id="spRequiredPages" name="requiredPages" rows="2" class="sp-textarea" style="min-height:84px;" placeholder="مثال: صفحه اصلی، درباره ما، خدمات، نمونه‌کارها، جزئیات، تماس با ما"></textarea>
+                  <div id="errRequiredPages" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spDesignPreferences">
+                    ترجیحات طراحی <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <textarea id="spDesignPreferences" name="designPreferences" rows="2" class="sp-textarea" style="min-height:84px;" placeholder="مثال: مدرن و مینیمال، حالت تیره/روشن، تایپوگرافی خوانا، چیدمان شبکه‌ای"></textarea>
+                  <div id="errDesignPreferences" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spStep4RefLinks">
+                    لینک‌های مرجع <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <textarea id="spStep4RefLinks" name="step4ReferenceLinks" rows="2" class="sp-textarea" style="min-height:84px;" placeholder="لینک طرح‌ها، صفحات نمونه یا منابعی که می‌خواهید بررسی شوند"></textarea>
+                  <div id="errStep4RefLinks" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spBudget">
+                    بودجه تقریبی <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <input id="spBudget" name="approximateBudget" type="text" class="sp-input" placeholder="مثال: منعطف، یا بازه بودجه مدنظر شما">
+                  <div id="errBudget" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spTimeline">
+                    زمان‌بندی مورد انتظار <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <input id="spTimeline" name="expectedTimeline" type="text" class="sp-input" placeholder="مثال: ۳ تا ۶ هفته یا تاریخ هدف تحویل">
+                  <div id="errTimeline" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="sp-field">
+                  <label class="sp-label" for="spAdditionalNotes">
+                    یادداشت‌ها و توضیحات تکمیلی <span class="sp-opt">(اختیاری)</span>
+                  </label>
+                  <input id="spAdditionalNotes" name="additionalNotes" type="text" class="sp-input" placeholder="هر نکته تکمیلی یا سوالی که لازم است بدانیم">
+                  <div id="errAdditionalNotes" class="sp-error" role="alert" aria-live="polite"></div>
+                </div>
+              </div>
+
+              <div class="sp-field" style="margin-top:1.15rem;">
+                <label class="sp-label" for="spAttachmentsInput">
+                  پیوست فایل‌ها <span class="sp-opt">(اختیاری — انتخاب چند فایل)</span>
+                </label>
+                <div id="spDropzone" class="sp-dropzone">
+                  <input id="spAttachmentsInput" name="attachments" type="file" class="sp-file-input-hidden" multiple accept=".pdf,.png,.jpg,.jpeg,.webp,.svg,.zip,.txt,.md,.doc,.docx">
+                  <p style="margin-bottom:0.75rem;">فایل‌های راهنما، وایرفریم، مستندات یا تصاویر مرتبط را انتخاب کنید یا بکشید و رها کنید.</p>
+                  <button type="button" id="spSelectFilesBtn" class="btn btn-secondary btn-sm">انتخاب فایل‌ها</button>
+                  <div class="sp-hint" id="spAttachmentLimitsHint" style="margin-top:0.65rem;"></div>
+                </div>
+                <div id="errAttachments" class="sp-error" role="alert" aria-live="polite"></div>
+                <div id="spAttachmentsList" class="sp-file-list" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <!-- STEP 5: FINAL REVIEW AND CONFIRMATION -->
+            <div class="sp-step-pane" data-step-pane="4" role="tabpanel">
+              <div class="sp-pane-header">
+                <h2>۵. بازبینی نهایی و تأیید</h2>
+                <p>تمام بخش‌های زیر را بررسی کنید. با دکمه «ویرایش» در هر بخش می‌توانید بدون از دست رفتن سایر داده‌ها به مرحله مربوطه بازگردید.</p>
+              </div>
+
+              <div id="spReviewSections" class="sp-review-sections">
+                <!-- 1. Personal Information -->
+                <article class="sp-review-card">
+                  <div class="sp-review-head">
+                    <h3>۱. اطلاعات فردی</h3>
+                    <button type="button" class="sp-edit-btn" data-edit-step="0">ویرایش</button>
+                  </div>
+                  <dl class="sp-review-dl" id="revSectionPersonal"></dl>
+                </article>
+
+                <!-- 2. Brand and Business Information -->
+                <article class="sp-review-card">
+                  <div class="sp-review-head">
+                    <h3>۲. اطلاعات برند و کسب‌وکار</h3>
+                    <button type="button" class="sp-edit-btn" data-edit-step="1">ویرایش</button>
+                  </div>
+                  <dl class="sp-review-dl" id="revSectionBrand"></dl>
+                </article>
+
+                <!-- 3. Website Project Information -->
+                <article class="sp-review-card">
+                  <div class="sp-review-head">
+                    <h3>۳. اطلاعات پروژه وب‌سایت</h3>
+                    <button type="button" class="sp-edit-btn" data-edit-step="2">ویرایش</button>
+                  </div>
+                  <dl class="sp-review-dl" id="revSectionWebsite"></dl>
+                </article>
+
+                <!-- 4. Project Requirements -->
+                <article class="sp-review-card">
+                  <div class="sp-review-head">
+                    <h3>۴. توضیحات پروژه و نیازمندی‌ها</h3>
+                    <button type="button" class="sp-edit-btn" data-edit-step="3">ویرایش</button>
+                  </div>
+                  <dl class="sp-review-dl" id="revSectionRequirements"></dl>
+                </article>
+
+                <!-- 5. Attachments -->
+                <article class="sp-review-card">
+                  <div class="sp-review-head">
+                    <h3>۵. فایل‌های پیوست</h3>
+                    <button type="button" class="sp-edit-btn" data-edit-step="3">ویرایش</button>
+                  </div>
+                  <dl class="sp-review-dl" id="revSectionAttachments"></dl>
+                </article>
+              </div>
+
+              <div class="sp-privacy-box" role="region" aria-label="اعلان حریم خصوصی">
+                <div class="sp-privacy-title">اعلان حریم خصوصی و وضعیت دمو</div>
+                <p class="sp-privacy-text">
+                  اطلاعات واردشده در این فرم صرفاً برای نمایش پیش‌نمایش درخواست وب‌سایت در محیط مرورگر شما استفاده می‌شود. این نسخه کاملاً فرانت‌اند است و هیچ اطلاعات یا فایلی به سرور واقعی برسام یا پایگاه داده ارسال یا ذخیره نمی‌شود.
+                </p>
+              </div>
+
+              <div class="sp-confirm-box">
+                <label class="sp-check-label" for="spConfirmAccuracy">
+                  <input id="spConfirmAccuracy" name="confirmAccuracy" type="checkbox" required>
+                  <span>صحت اطلاعات واردشده را تأیید می‌کنم و با ارسال درخواست به برسام موافقم.</span>
+                </label>
+                <div id="errConfirmAccuracy" class="sp-error" role="alert" aria-live="polite"></div>
+              </div>
+
+              <div id="spFormErrorBanner" class="sp-error" role="alert" aria-live="polite"></div>
+
+              <div id="spDemoSubmissionResult" class="sp-demo-banner" style="display:none;" role="status" aria-live="polite"></div>
+            </div>
+
+            <!-- Navigation & Submit Controls -->
+            <div class="sp-actions">
+              <div class="sp-actions-group">
+                <button type="button" id="spPrevBtn" class="btn btn-secondary">مرحله قبل</button>
+              </div>
+              <div class="sp-actions-group">
+                <button type="button" id="spNextBtn" class="btn btn-primary">مرحله بعد</button>
+                <button type="submit" id="spFinalSubmitBtn" class="btn btn-primary" style="display:none;" disabled aria-disabled="true">ثبت و ارسال درخواست</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Confirmation Modal Before Final Submission -->
+  <div id="spConfirmModalBackdrop" class="sp-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="spConfirmModalTitle" aria-hidden="true">
+    <div class="sp-modal" id="spConfirmModal">
+      <h3 id="spConfirmModalTitle">آیا از صحت اطلاعات واردشده اطمینان دارید؟</h3>
+      <p>پس از تأیید، خلاصه درخواست وب‌سایت شما در حالت نمایشی (فرانت‌اند) پردازش می‌شود و هیچ داده‌ای به سرور واقعی ارسال نخواهد شد.</p>
+      <div class="sp-modal-actions">
+        <button type="button" id="spModalEditBackBtn" class="btn btn-secondary">بازگشت و ویرایش</button>
+        <button type="button" id="spModalConfirmProceedBtn" class="btn btn-primary">تأیید و ادامه</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <img src="logo.png" alt="لوگو برسام" width="34" height="34">
+            <span class="brand-wordmark">
+              <span class="fa">برسام</span>
+              <span class="sep">|</span>
+              <span class="en">BARSAM</span>
+            </span>
+          </a>
+          <p>ایده‌ها را به تجربه‌های دیجیتال تبدیل می‌کنیم. طراحی وب‌سایت، توسعه فرانت‌اند و محصولات دیجیتال با دقت و استانداردهای مدرن.</p>
+          <div class="footer-statement ltr">BARSAM — Build Beyond Expectations.</div>
+        </div>
+        <div class="footer-col">
+          <h4>دسترسی سریع</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">خانه</a></li>
+            <li><a href="services.html">خدمات</a></li>
+            <li><a href="about.html">درباره ما</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>ارتباط با ما</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@barsam.example" class="ltr">hello@barsam.example</a></li>
+            <li><span class="ltr">+98 21 0000 0000</span></li>
+          </ul>
+          <div class="social-row">
+            <a href="#" class="social-btn" aria-label="اینستاگرام (جایگزین شود)">IG</a>
+            <a href="#" class="social-btn" aria-label="لینکدین (جایگزین شود)">IN</a>
+            <a href="#" class="social-btn" aria-label="گیت‌هاب (جایگزین شود)">GH</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span id="currentYear">2026</span> استودیو دیجیتال برسام (BARSAM). تمامی حقوق محفوظ است.</div>
+        <div>ساخته شده با تمرکز بر کیفیت، دقت و طراحی آینده‌نگر.</div>
+      </div>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" aria-label="بازگشت به بالا">↑</button>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

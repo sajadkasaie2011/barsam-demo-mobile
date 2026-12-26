@@ -1,0 +1,17 @@
+/* اصلاحات موبایل */
+.theme-toggle svg, [data-theme-toggle] svg { width: 20px; height: 20px; }
+
+@media (max-width: 768px) {
+  /* جلوگیری از زوم خودکار آیفون روی فرم‌ها */
+  input, select, textarea { font-size: 16px !important; }
+  img { max-width: 100%; }
+  /* دکمه‌ها اگر جا نشدند زیر هم بروند */
+  .container[style*="display:flex"] { flex-wrap: wrap; }
+}
+
+@media (max-width: 480px) {
+  /* فرم پروژه: فقط مرحله‌ی فعلی نشان داده شود */
+  .sp-stepper .sp-step-btn:not(.is-active) { display: none; }
+  .sp-stepper { display: flex; }
+  .sp-stepper .sp-step-btn.is-active { flex: 1 0 100%; }
+}
